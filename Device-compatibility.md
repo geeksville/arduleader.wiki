@@ -12,11 +12,13 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * Samsung Galaxy S3
 * Samsung Galaxy Note II
 * Vizio VTAB1008
+* HTC Droid DNA
+* Motorola Droid RAZR Maxx HD
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
 * PIPOv2 - Needs a kernel update installed?
 
 # Known problem devices
-(none, yet)
+
 
