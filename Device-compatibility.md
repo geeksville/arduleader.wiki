@@ -5,6 +5,10 @@ In general any 'high end' with Android 3.1 or later should work fine with this a
 * Google Nexus 10"
 * Samsung Galaxy Nexus
 * Motorola Xoom
+* ACER Iconia WTAB500
+* ACER Iconia TAB500
+* Samsung Galaxy SII
+* Vizio VTAB1008
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
