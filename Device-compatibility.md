@@ -8,7 +8,7 @@ In general any 'high end' with Android 3.1 or later should work fine with this a
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
-* PIPOv2
+* PIPOv2 - Needs a kernel update installed?
 
 # Known problem devices
 (none, yet)
