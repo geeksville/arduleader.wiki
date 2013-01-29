@@ -1,9 +1,10 @@
-In general any 'high end' with Android 4.0 or later should work fine with this application.  There is no need to 'root' the phone. Lower end devices may or may not support USB host mode (but even low end recent devices usually have such support).
+In general any 'high end' with Android 3.1 or later should work fine with this application.  There is no need to 'root' the phone. Lower end devices may or may not support USB host mode (but even low end recent devices usually have such support).
 
 # Known working devices
 * Google Nexus 7"
 * Google Nexus 10"
 * Samsung Galaxy Nexus
+* Motorola Xoom
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
