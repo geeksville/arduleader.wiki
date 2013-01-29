@@ -9,6 +9,7 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * ACER Iconia WTAB500
 * ACER Iconia TAB500
 * Samsung Galaxy SII
+* Samsung Galaxy S3
 * Samsung Galaxy Note II
 * Vizio VTAB1008
 
