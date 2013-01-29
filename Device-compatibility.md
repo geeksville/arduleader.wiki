@@ -5,6 +5,7 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * Google Nexus 10"
 * Samsung Galaxy Nexus
 * Motorola Xoom
+* Motorola Xoom/3G
 * ACER Iconia WTAB500
 * ACER Iconia TAB500
 * Samsung Galaxy SII
