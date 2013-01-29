@@ -5,8 +5,10 @@ In general any 'high end' with Android 4.0 or later should work fine with this a
 * Google Nexus 10"
 * Samsung Galaxy Nexus
 
-# Devices that work, with tweaking (please include notes about special steps needed)
+# Devices that work, with tweaking 
+(please include notes about special steps needed)
 * PIPOv2
 
 # Known problem devices
+(none, yet)
 
