@@ -4,21 +4,21 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * Google Nexus 7"
 * Google Nexus 10"
 * Samsung Galaxy Nexus
+* HTC Droid DNA
 * Motorola Xoom
 * Motorola Xoom/3G
+* Motorola Droid RAZR Maxx HD
 * ACER Iconia WTAB500
 * ACER Iconia TAB500
 * Samsung Galaxy SII
 * Samsung Galaxy S3
 * Samsung Galaxy Note II
 * Vizio VTAB1008
-* HTC Droid DNA
-* Motorola Droid RAZR Maxx HD
+* Vodafone Alps GT-I93000
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
 * PIPOv2 - Needs a kernel update installed?
 
 # Known problem devices
-
 
