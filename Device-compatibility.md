@@ -15,6 +15,7 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * Samsung Galaxy Note II
 * Vizio VTAB1008
 * Vodafone Alps GT-I93000
+* ASUS Transformer Infinity TF700
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
