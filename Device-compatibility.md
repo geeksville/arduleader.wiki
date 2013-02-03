@@ -22,4 +22,4 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * PIPOv2 - Needs a kernel update installed?
 
 # Known problem devices
-
+* Nexus 4 - USB is apparently missing 5V, so they turned the feature off in software. A xda-forums build might work, but you'd need a powered hub.  See [bug](https://android.googlesource.com/device/lge/mako/+show/f608db225c5ead1c255fd84fa7f5431c2e3b3a72%5E2).
