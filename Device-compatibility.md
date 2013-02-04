@@ -13,6 +13,7 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 * Samsung Galaxy SII
 * Samsung Galaxy S3
 * Samsung Galaxy Note II
+* Samsung Galaxy Tab II
 * Vizio VTAB1008
 * GT-I93000
 * ASUS Transformer Infinity TF700
