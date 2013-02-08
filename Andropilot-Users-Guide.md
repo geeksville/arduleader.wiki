@@ -73,7 +73,7 @@ The main control functionality of the Andropilot application occurs through the 
           * **_Outbound Host_** - Allows changing the outbound host ip address of the receiving host.
           * **_Outbound Port Number_** - Allows changing the outbound UDP Port number for the receiving host.
        * **Serial Preferences**
-          * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected the androids usb port.
+          * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected to the androids usb port.
           * **_APM Baud Rate_** - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
 
 ***
