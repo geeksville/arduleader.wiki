@@ -42,7 +42,8 @@ Once you download the application it is quite straight forward, it installs auto
 The basic user interface sections allow you to see in realtime all areas of interest in regards to your APM craft. 
 
 The main control functionality of the Andropilot application occurs through the interaction with the **Settings section** (Top right corner of the application with 3 bullets) and the **flight modes interface** on the (Top Right middle corner of the Application)
-   * **Flight Modes Section** - By pressing the flight modes button you are able to change in realtime the flight mode of the APM flight control/autopilot. You change between any available flight modes you have programmed into your APM such as Stabilize mode, Autopilot mode, Acro Mode, Loiter, etc...
+   * **Flight Modes Section** - By pressing the flight modes button you are able to change in realtime the flight mode of the APM flight control/autopilot. You can change between any available flight modes you have programmed into your APM such as:
+     * **_Stabilize Mode_**
    * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
      * **Full Settings Menu** - In the setting menu you get a full screen on the application where you can interact with the following settings:
        * **Fight Preferences**
