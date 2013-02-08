@@ -40,3 +40,8 @@ Once you download the application it is quite straight forward, it installs auto
 * **Status Messages Section** (Bottom right side of User Interface) this is where you will see realtime status updates on the communication via Mavlink between the ground station and the APM craft.
    * The is no application interaction with the Status Message Section is is simply providing realtime status updates between the APM and the ground station.
 The basic user interface sections allow you to see in realtime all areas of interest in regards to your APM craft. 
+
+The main control functionality of the Andropilot application occur through the interaction with the a flight modes interface on the (Top Right middle corner of the Application) and the sliding tabs section which you interact with by sliding to the left or right in the Vehicle Overview Section.
+
+* **Flight Modes Interface** - By pressing on this button you can directly change the flight mode of the APM flight control/autopilot in realtime, such as putting the craft into Stabilize mode, Autopilot mode, Acro Mode and so on.
+
