@@ -41,7 +41,12 @@ Once you download the application it is quite straight forward, it installs auto
    * The is no application interaction with the Status Message Section is is simply providing realtime status updates between the APM and the ground station.
 The basic user interface sections allow you to see in realtime all areas of interest in regards to your APM craft. 
 
-The main control functionality of the Andropilot application occur through the interaction with the a flight modes interface on the (Top Right middle corner of the Application) and the sliding tabs section which you interact with by sliding to the left or right in the Vehicle Overview Section.
+The main control functionality of the Andropilot application occur through the interaction with the Settings section (Top right cornet of the application with 3 bullets) and the flight modes interface on the (Top Right middle corner of the Application) as well you can move via sliding tabs section and interact with by sliding other interface section in the right section of the application. These sections are as follows:
+   * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
+   * **Parameters Section** - You can enter this section by sliding left with you finger, it allows you to see in realtime all major parameters associated with the APM flight control/autopilot as well as change and write updates to these parameters in realtime.
+   * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
+   * **HUD Section** - If you continue sliding left you will enter the HUD Section next, this section allows you to see a realtime (HUD) heads up display associated to your APM flight control/autopilot. You will be able to see roll, pitch and yaw angles of the aircraft as well as current compass direction.
+   * **RC Channels Section** - If you continue sliding left you will enter the RC Channels Section next, this section allows you to see the current RC channel information coming from the APM through the telemetry to the ground station. 
 
 * **Flight Modes Interface** - By pressing on this button you can directly change the flight mode of the APM flight control/autopilot in realtime, such as putting the craft into Stabilize mode, Autopilot mode, Acro Mode and so on.
 
