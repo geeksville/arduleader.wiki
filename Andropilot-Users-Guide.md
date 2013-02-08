@@ -12,7 +12,7 @@ The goal of the project is to create an Open Source Android based Ground Station
 **This software is BETA so please be aware of that**, in it's current stage do not use it as your primary ground station when flying APM - have your radio at the ready this is BETA code!
 
 
-**Equipment Requirements to Utilize Andropilot**
+**Equipment Requirements to Utilize Andropilot:**
 
 * Android Tablet or Phone running Android version 3.2 or Higher. Some performance benefits are achieved on versions of Android 4.2 or higher due to changes in features and functions. Please be aware Mavlink protocol speed will not be as fast on Android versions below version 4.2.
 * 3DRobotics Wireless Telemetry Modem pair - one for the ground station and one for the APM flight control/autopilot.
@@ -29,7 +29,7 @@ Once you download the application it is quite straight forward, it installs auto
 
 [Screen Capture showing Overview of Andropilot Graphic User Interface](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
 
-**The initial Ground Station screen is composed of 3 sections**
+**The initial Ground Station screen is composed of 3 sections:**
 
 * **Realtime Mapping Section** (Left side of User interface) this is where you will see the Airplane icon indicating your APM based crafts current status and flight path.
 
