@@ -76,7 +76,7 @@ The main control functionality of the Andropilot application occurs through the 
           * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected the androids usb port.
           * **_APM Baud Rate_** - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
 
-_You can enter additional sections of the application by sliding over the **Blue Highlighted section** with your finger _**right above the Vehicle Overview Section **_- looks like a blue bar. When you slide to the left you can enter additional sections described below:_
+_You can enter additional sections of the application by sliding over the **Blue Highlighted section with your finger right above the Vehicle Overview Section** - looks like a blue bar. When you slide to the left you can enter additional sections described below:_
    * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
    * **Parameters Section** - You can enter this section by sliding left with you finger, it allows you to see in realtime all major parameters associated with the APM flight control/autopilot as well as change and write updates to these parameters in realtime.
    * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
