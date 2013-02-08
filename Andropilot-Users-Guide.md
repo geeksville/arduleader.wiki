@@ -65,7 +65,7 @@ The main control functionality of the Andropilot application occurs through the 
           * _Wireless Baud Rate_
           * _APM Baud Rate_
 
-You can enter additional section of the application by sliding over the Blue Highlighted section with your finger. When you slide to the left you can enter additional section described below:
+_**You can enter additional section of the application by sliding over the Blue Highlighted section with your finger. When you slide to the left you can enter additional section described below:**_
    * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
    * **Parameters Section** - You can enter this section by sliding left with you finger, it allows you to see in realtime all major parameters associated with the APM flight control/autopilot as well as change and write updates to these parameters in realtime.
    * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
