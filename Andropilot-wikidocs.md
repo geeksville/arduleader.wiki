@@ -1,4 +1,4 @@
 Welcome to the Andropilot (arduleader) wiki!
 
-* [Device-compatibility](Notes on device compatibility)
-* [Troubleshooting]Troubleshooting
+* Notes on [device compatibility](Device-compatibility)
+* [Troubleshooting](Troubleshooting)
