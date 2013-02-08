@@ -53,24 +53,24 @@ The main control functionality of the Andropilot application occurs through the 
    * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
      * **Full Settings Menu** - In the setting menu you get a full screen on the application where you can interact with the following settings:
        * **Fight Preferences**
-          * _Voltage Warning Level_ - Allows changing the voltage warning levels in Volts.
-          * _Percent Charge Warning Level_ - Allows changing the percent of Charge warning level in percent.
-          * _RSSI Warning Level_ - Allows changing the RSSI signal minimum warning level in signal percent.
-          * _Satellite Warning Level_ - Allows changing the satellite warning level in number of satellites minimum.
-          * _Speech Enablement_ - Clicking on this enables or disables speech messages.
-          * _Announce Altitude Threshold_ - Allows changing the altitude change threshold in meters.
+          * **_Voltage Warning Level_** - Allows changing the voltage warning levels in Volts.
+          * **_Percent Charge Warning Level_** - Allows changing the percent of Charge warning level in percent.
+          * **_RSSI Warning Level_** - Allows changing the RSSI signal minimum warning level in signal percent.
+          * **_Satellite Warning Level_** - Allows changing the satellite warning level in number of satellites minimum.
+          * **_Speech Enablement_** - Clicking on this enables or disables speech messages.
+          * **_Announce Altitude Threshold_** - Allows changing the altitude change threshold in meters.
        * **Mavlink Preferences**
-          * _Log To File_ - This enables or disables logging to the android devices SDCARD under.
-          * _Keep Screen On_ - This enables or disables keeping the screen on when running the application
-          * _Stay Awake When Connected_ - This enables or disables CPU Awake on the Android Device to keep it from sleeping.
+          * **_Log To File_** - This enables or disables logging to the android devices SDCARD under.
+          * **_Keep Screen On_** - This enables or disables keeping the screen on when running the application
+          * **_Stay Awake When Connected_** - This enables or disables CPU Awake on the Android Device to keep it from sleeping.
        * **Networking Preferences**
-          * _UDP Mode Selection_ - Allows selecting type of UDP Mode. Disabled, Uplink or Downlink.
-          * _Inbound Port Number_ - Allows changing the UDP port number for the inbound UDP port.
-          * _Outbound Host_ - Allows changing the outbound host ip address of the receiving host.
-          * _Outbound Port Number_ - Allows changing the outbound UDP Port number for the receiving host.
+          * **_UDP Mode Selection_** - Allows selecting type of UDP Mode. Disabled, Uplink or Downlink.
+          * **_Inbound Port Number_** - Allows changing the UDP port number for the inbound UDP port.
+          * **_Outbound Host_** - Allows changing the outbound host ip address of the receiving host.
+          * **_Outbound Port Number_** - Allows changing the outbound UDP Port number for the receiving host.
        * **Serial Preferences**
-          * _Wireless Baud Rate_ - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected the androids usb port.
-          * _APM Baud Rate_ - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
+          * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected the androids usb port.
+          * **_APM Baud Rate_** - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
 
 _**You can enter additional sections of the application by sliding over the Blue Highlighted section with your finger (right above the Vehicle Overview Section - looks like a blue bar. When you slide to the left you can enter additional sections described below:**_
    * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
