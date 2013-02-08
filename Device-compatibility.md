@@ -1,7 +1,9 @@
 In general any 'high end' device with Android 3.1 or later should work fine with this application.  There is no need to 'root' the phone. Lower end devices may or may not support USB host mode (but even low end recent devices usually have such support).
 
+If anyone already has a device with >=3.1 and <4.2, don't worry.  The app will continue to work, but it is possible to get much better USB throughput with 4.2 or later.
+
 # Known working devices
-* Google Nexus 7"
+* Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tablets, but the price is good and the software support from Google is top notch.
 * Google Nexus 10"
 * Samsung Galaxy Nexus
 * HTC Droid DNA
