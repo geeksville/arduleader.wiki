@@ -6,6 +6,7 @@
 * Speech output (for mode, altitude and battery alerts)
 * Capture tlog files to sdcard
 * Direct connect to USB on the APM
+* RC channel 'raw' view
 * 3DR telemetry module support
 * Warnings for low battery, low rssi, or low GPS sat count
 * Fully android 'native' (Scala backend talks directly to the USB device and renders the frontend)
