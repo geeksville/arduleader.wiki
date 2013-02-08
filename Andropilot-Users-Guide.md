@@ -3,7 +3,7 @@
 
 **Introduction:**
 
-Andropilot is an Android based Ground Control Station developed by Kevin Hester with support from the community on Diydrones.com. The core use of Andropilot is to have realtime mobile telemetry data, dynamic flight management insight and direct transitive interaction with the APM flight control/autopilot on a portable light weight Android device vs. a full PC laptop or Macbook which is not as convenient to use in the field and has lower battery life then today's mobile tablets and iOS devices.
+Andropilot is an Android based Ground Control Station developed by Kevin Hester with support from the community on Diydrones.com. The core use of Andropilot is to have realtime mobile telemetry data, dynamic flight management insight and direct transitive interaction with the APM flight control/autopilot on a portable light weight Android device vs. a full PC laptop or Macbook which is not as convenient to use in the field and has lower battery life then today's mobile tablets and iOS devices. Andropilot can completely control an APM craft from takeoff to landing, if craft has been properly setup and flight tested with the standard Mission Planner with success in Autonomous flight. Although you could fly the craft with Andropilot stand alone we suggest you do this with caution until a stable RTW version is available. _**Andropilot is a BETA project currently and should be treated as such.**_
 
 This project is GPL v3.0 licensed. Copyright 2012 Kevin Hester. 
 
