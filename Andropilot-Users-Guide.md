@@ -45,7 +45,7 @@ The main control functionality of the Andropilot application occurs through the 
    * **Flight Modes Section** - By pressing the flight modes button you are able to change in realtime the flight mode of the APM flight control/autopilot. You change between any available flight modes you have programmed into your APM such as Stabilize mode, Autopilot mode, Acro Mode, Loiter, etc...
    * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
       * **Full Settings Menu** - In the setting menu you get a full screen on the application where you can interact with the following settings:
-       * **Fight Preferences**
+      * **Fight Preferences**
         * _Voltage Warning Level_
         * _Percent Charge Warning Level_
         * _RSSI Warning Level_
