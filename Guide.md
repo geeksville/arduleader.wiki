@@ -7,6 +7,13 @@ Andropilot is an Android based Ground Control Station developed by Kevin Hester 
 
 The goal of the project is to create an Open Source Android based Ground Station for the [APM Open Source Platform Flight Control/Autopilot](http://www.diydrones.com/profiles/blogs/ardupilot-mega-home-page) with the ability to utilize Realtime Telemetry via the [3DRRobotics Wireless Serial Modems](http://store.diydrones.com/3DR_RadioTelemetry_Kit_915_Mhz_p/kt-telemetry-3dr915.htm) as well as the [Xbee Wireless Serial Modems.](http://www.digi.com/xbee/). The Andropilot is designed to be utilized on Android based Tablets and Phones. It is an ever evolving project and the code will be updating rapidly.
 
+***This software is BETA so please be aware of that, in it's current stage do not use it as your **primary ground station** when flying APM - have your radio at the ready this is BETA code!
+
 **Getting Started with Andropilot**
 
 Before you can utilize Andropilot you need to download and install it. Andropilot can be downloaded two ways, via the [Google Playstore](https://play.google.com/store/search?q=andropilot) or via the [download section for the Andropilot project on Github.](https://github.com/geeksville/arduleader/downloads). The latest code for Andropilot is available quickest on the github download section, the Google Playstore may have a delay in having the latest copy of the code, just be aware and check the version number listed when downloading from Playstore.
+
+**Installation**
+
+Once you download the application it is quite straight forward, it installs automatically to your android tablet or phone and the application will immediately be accessible from you applications section of your device. 
+
