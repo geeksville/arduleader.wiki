@@ -91,4 +91,4 @@ _You can enter additional sections of the application by sliding over the **Blue
 
 This Andropilot Users Guide is a work in progress, it will be updated regularly as Andropilot evolves. We hope you enjoy utilizing Andropilot and please visit Diydrones.com and join the APM community to learn more and interact with the community.
 
-_**Updated on: February 8th, 2013 @ 12:40pm PST**_
+_**Updated on: February 8th, 2013 @ 1:54pm PST**_
