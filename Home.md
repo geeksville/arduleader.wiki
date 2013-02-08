@@ -1,7 +1,7 @@
 Welcome to the Andropilot (arduleader) wiki!
 
-* [Features](Features)
+* [Features](wiki/Features)
 * Notes on [device compatibility](wiki/Device-compatibility)
-* Users [guide](Guide)
-* [Troubleshooting](Troubleshooting)
+* Users [guide](wiki/Guide)
+* [Troubleshooting](wiki/Troubleshooting)
  
