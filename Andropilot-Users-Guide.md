@@ -23,4 +23,6 @@ Before you can utilize Andropilot you need to download and install it. Andropilo
 
 **Installation**
 
-Once you download the application it is quite straight forward, it installs automatically to your android tablet or phone and the application will immediately be accessible from you applications section of your device. 
+Once you download the application it is quite straight forward, it installs automatically to your android tablet or phone and the application will immediately be accessible from you applications section of your device. Just press on the Andropilot Icon and it will load up.
+
+http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png
