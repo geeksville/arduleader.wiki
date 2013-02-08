@@ -41,12 +41,36 @@ Once you download the application it is quite straight forward, it installs auto
    * The is no application interaction with the Status Message Section is is simply providing realtime status updates between the APM and the ground station.
 The basic user interface sections allow you to see in realtime all areas of interest in regards to your APM craft. 
 
-The main control functionality of the Andropilot application occur through the interaction with the Settings section (Top right cornet of the application with 3 bullets) and the flight modes interface on the (Top Right middle corner of the Application) as well you can move via sliding tabs section and interact with by sliding other interface section in the right section of the application. These sections are as follows:
+The main control functionality of the Andropilot application occurs through the interaction with the **Settings section** (Top right corner of the application with 3 bullets) and the **flight modes interface** on the (Top Right middle corner of the Application)
+   * **Flight Modes Section** - By pressing the flight modes button you are able to change in realtime the flight mode of the APM flight control/autopilot. You change between any available flight modes you have programmed into your APM such as Stabilize mode, Autopilot mode, Acro Mode, Loiter, etc...
+   * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
+      * **Full Settings Menu** - In the setting menu you get a full screen on the application where you can interact with the following settings:
+       * **Fight Preferences**
+        * **_Voltage Warning Level_**
+        * **_Percent Charge Warning Level_**
+        * **_RSSI Warning Level_**
+        * **_Satellite Warning Level_**
+        * **_Speech Enablement_**
+        * **_Announce Altitude Threshold_**
+      * **Mavlink Preferences**
+        * **_Log To File_**
+        * **_Keep Screen On_**
+        * **_Stay Awake When Connected_**
+      * **Networking Preferences**
+        * **_UDP Mode Selection_**
+        * **_Inbound Port Number_**
+        * **_Outbound Host_**
+        * **_Outbound Port Number_**
+      * **Serial Preferences**
+        * **_Wireless Baud Rate_**
+        * **_APM Baud Rate_**
+
+You can enter additional section of the application by sliding over the Blue Highlighted section with your finger. When you slide to the left you can enter additional section described below:
    * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
    * **Parameters Section** - You can enter this section by sliding left with you finger, it allows you to see in realtime all major parameters associated with the APM flight control/autopilot as well as change and write updates to these parameters in realtime.
    * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
    * **HUD Section** - If you continue sliding left you will enter the HUD Section next, this section allows you to see a realtime (HUD) heads up display associated to your APM flight control/autopilot. You will be able to see roll, pitch and yaw angles of the aircraft as well as current compass direction.
    * **RC Channels Section** - If you continue sliding left you will enter the RC Channels Section next, this section allows you to see the current RC channel information coming from the APM through the telemetry to the ground station. 
 
-* **Flight Modes Interface** - By pressing on this button you can directly change the flight mode of the APM flight control/autopilot in realtime, such as putting the craft into Stabilize mode, Autopilot mode, Acro Mode and so on.
+
 
