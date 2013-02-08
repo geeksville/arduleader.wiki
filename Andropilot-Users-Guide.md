@@ -27,7 +27,7 @@ Once you download the application it is quite straight forward, it installs auto
 
 **Andropilot Application Overview**
 
-[Screen Capture showing Overview of Andropilot Graphic User Interface](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
+![Screen Capture showing Overview of Andropilot Graphic User Interface](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
 
 **The initial Ground Station screen is composed of 3 sections:**
 
