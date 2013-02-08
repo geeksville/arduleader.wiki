@@ -46,24 +46,24 @@ The main control functionality of the Andropilot application occurs through the 
    * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
       * **Full Settings Menu** - In the setting menu you get a full screen on the application where you can interact with the following settings:
        * **Fight Preferences**
-        * **_Voltage Warning Level_**
-        * **_Percent Charge Warning Level_**
-        * **_RSSI Warning Level_**
-        * **_Satellite Warning Level_**
-        * **_Speech Enablement_**
-        * **_Announce Altitude Threshold_**
+        * _Voltage Warning Level_
+        * _Percent Charge Warning Level_
+        * _RSSI Warning Level_
+        * _Satellite Warning Level_
+        * _Speech Enablement_
+        * _Announce Altitude Threshold_
       * **Mavlink Preferences**
-        * **_Log To File_**
-        * **_Keep Screen On_**
-        * **_Stay Awake When Connected_**
+        * _Log To File_
+        * _Keep Screen On_
+        * _Stay Awake When Connected_
       * **Networking Preferences**
-        * **_UDP Mode Selection_**
-        * **_Inbound Port Number_**
-        * **_Outbound Host_**
-        * **_Outbound Port Number_**
+        * _UDP Mode Selection_
+        * _Inbound Port Number_
+        * _Outbound Host_
+        * _Outbound Port Number_
       * **Serial Preferences**
-        * **_Wireless Baud Rate_**
-        * **_APM Baud Rate_**
+        * _Wireless Baud Rate_
+        * _APM Baud Rate_
 
 You can enter additional section of the application by sliding over the Blue Highlighted section with your finger. When you slide to the left you can enter additional section described below:
    * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
