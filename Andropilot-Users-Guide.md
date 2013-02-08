@@ -64,7 +64,7 @@ The main control functionality of the Andropilot application occurs through the 
           * **_Speech Enablement_** - Clicking on this enables or disables speech messages.
           * **_Announce Altitude Threshold_** - Allows changing the altitude change threshold in meters.
        * **Mavlink Preferences**
-          * **_Log To File_** - This enables or disables logging to the android devices SDCARD under.
+          * **_Log To File_** - This enables or disables logging to the android devices SDCARD under /sdcard/andropilot.
           * **_Keep Screen On_** - This enables or disables keeping the screen on when running the application
           * **_Stay Awake When Connected_** - This enables or disables CPU Awake on the Android Device to keep it from sleeping.
        * **Networking Preferences**
