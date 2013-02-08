@@ -25,6 +25,8 @@ Before you can utilize Andropilot you need to download and install it. Andropilo
 
 Once you download the application it is quite straight forward, it installs automatically to your android tablet or phone and the application will immediately be accessible from you applications section of your device. Just press on the Andropilot Icon and it will load up.
 
+**Andropilot Application Overview**
+
 [Screen Capture showing Overview of Andropilot Graphic User Interface](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
 
 **The initial Ground Station screen is composed of 3 sections**
@@ -34,3 +36,5 @@ Once you download the application it is quite straight forward, it installs auto
 * **Vehicle Overview Section** (Top right side of User interface) this where you will see current telemetry data in regards to you Battery level, Altitude, Latitude and Longitude as well as the number of satellites acquired by your GPS and your telemetry modems RSSI levels.
 
 * **Status Messages Section** (Bottom right side of User Interface) this is where you will see realtime status updates on the communication via Mavlink between the ground station and the APM craft.
+
+The basic user interface sections allow you to see in realtime all areas of interest in regards to your APM craft. 
