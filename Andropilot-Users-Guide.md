@@ -46,7 +46,7 @@ The basic user interface sections allow you to see in realtime all areas of inte
 ***
 
 The main control functionality of the Andropilot application occurs through the interaction with the **Settings section** (Top right corner of the application with 3 bullets) and the **flight modes interface** on the (Top Right middle corner of the Application)
-   * **Flight Modes Section** - By pressing the flight modes button you are able to change in realtime the flight mode of the APM flight control/autopilot. You can change between any available flight modes you have programmed into your APM such as:
+   * **Flight Modes Section** - By pressing the flight modes button(Top Middle right with gray down arrow) you are able to change in realtime the flight mode of the APM flight control/autopilot. You can change between any available flight modes you have programmed into your APM such as:
      * _Stabilize Mode_
      * _Autopilot Mode_
      * _Acro Mode_
