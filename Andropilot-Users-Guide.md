@@ -29,6 +29,8 @@ Once you download the application it is quite straight forward, it installs auto
 
 **The initial Ground Station screen is composed of 3 sections**
 
-* Realtime Mapping Section (Left side of User interface) this is where you will see the Airplane icon indicating your APM based crafts current status and flight path.
+* **Realtime Mapping Section** (Left side of User interface) this is where you will see the Airplane icon indicating your APM based crafts current status and flight path.
 
-* Vehicle Overview Section (Top right side of User interface) this where you will see current telemetry data in regards to you Battery level, Altitude, Latitude and Longitude as well as the number of satellites acquired by your GPS and your telemetry modems RSSI levels.
+* **Vehicle Overview Section** (Top right side of User interface) this where you will see current telemetry data in regards to you Battery level, Altitude, Latitude and Longitude as well as the number of satellites acquired by your GPS and your telemetry modems RSSI levels.
+
+* **Status Messages Section** (Bottom right side of User Interface) this is where you will see realtime status updates on the communication via Mavlink between the ground station and the APM craft.
