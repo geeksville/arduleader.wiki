@@ -1,4 +1,4 @@
-Andropilot Users Guide (BETA)
+**Andropilot Users Guide (BETA)**
 
 
 **Introduction:**
