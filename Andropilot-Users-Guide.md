@@ -93,4 +93,4 @@ This Andropilot Users Guide is a work in progress, it will be updated regularly 
 
 _Expect a video overview as well in the next coming days, check the guide & the [diydrones thread](http://www.diydrones.com/forum/topics/andropilot-alpha-tester-discussion-for-this-android-application?id=705844%3ATopic%3A1094076&page=43) for the link as we release it._
 
-_**Updated on: February 8th, 2013 @ 1:54pm PST**_
+_**Updated on: February 8th, 2013 @ 1:57pm PST**_
