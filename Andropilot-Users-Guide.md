@@ -79,6 +79,6 @@ _**You can enter additional sections of the application by sliding over the Blue
    * **HUD Section** - If you continue sliding left you will enter the HUD Section next, this section allows you to see a realtime (HUD) heads up display associated to your APM flight control/autopilot. You will be able to see roll, pitch and yaw angles of the aircraft as well as current compass direction.
 
 ***
-   [(Screen Capture of HUD Section)](http://api.ning.com/files/Y7XrEGzfaFe4BrE9b6W2O3z75S5nh8PI*c88GJjy8nyi2EPVmAhri0*f9bfVjEh6WUa7tuDQhSJ*a95M2yIznHTvbj4BW-Bv/770_2013020812393400_enshot_20130207213930.png?width=721)
+   ![(Screen Capture of HUD Section)](http://api.ning.com/files/Y7XrEGzfaFe4BrE9b6W2O3z75S5nh8PI*c88GJjy8nyi2EPVmAhri0*f9bfVjEh6WUa7tuDQhSJ*a95M2yIznHTvbj4BW-Bv/770_2013020812393400_enshot_20130207213930.png?width=721)
    * **RC Channels Section** - If you continue sliding left you will enter the RC Channels Section next, this section allows you to see the current RC channel information coming from the APM through the telemetry to the ground station. 
 
