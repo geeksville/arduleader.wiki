@@ -91,6 +91,6 @@ _You can enter additional sections of the application by sliding over the **Blue
 
 This Andropilot Users Guide is a work in progress, it will be updated regularly as Andropilot evolves. We hope you enjoy utilizing Andropilot and please visit Diydrones.com and join the APM community to learn more and interact with the community. 
 
-_Expect a video overview as well in the next coming days, check the guide for the link as we release it._
+_Expect a video overview as well in the next coming days, check the guide & the [diydrones thread](http://www.diydrones.com/forum/topics/andropilot-alpha-tester-discussion-for-this-android-application?id=705844%3ATopic%3A1094076&page=43) for the link as we release it._
 
 _**Updated on: February 8th, 2013 @ 1:54pm PST**_
