@@ -3,6 +3,6 @@
 * [Features](wiki/Features)
 * [Android Device Compatibility List](wiki/Device-compatibility)
 * [Autopilot Platform Compatibility List](wiki/Autopilot Platform Compatibility)
-* Users [guide](wiki/Andropilot Users Guide)
+* [Andropilot Users Guide](wiki/Andropilot Users Guide)
 * [Troubleshooting](wiki/Troubleshooting)
  
