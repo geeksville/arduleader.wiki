@@ -1,6 +1,6 @@
 **Welcome to the Andropilot (arduleader) wiki!**
 
-* [Features](wiki/Features)
+* [Andropilot Features](wiki/Features)
 * [Android Device Compatibility List](wiki/Device-compatibility)
 * [Autopilot Platform Compatibility List](wiki/Autopilot Platform Compatibility)
 * [Andropilot Users Guide](wiki/Andropilot Users Guide)
