@@ -2,7 +2,7 @@ Currently Andropilot works on the following Autopilot Platforms:
 
 * APM 2.0
 * APM 2.5
-* VBRAIN
-* Crius AIOP
 * Arduflyer 2.0
 * Arduflyer 2.5
+* Crius AIOP
+* VRBRAIN
