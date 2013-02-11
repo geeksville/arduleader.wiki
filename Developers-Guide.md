@@ -32,6 +32,7 @@ Andropilot is actually part of a larger framework for a JVM based ground control
 * Scandroid - A library of utility classes to make Scala development on Android more idiomatic.  Until you get into things deeper you probably just want to use this library 'as-is'.
 
 ## Key classes
+There is a fair amount of internal documentation.  Eventually someone will add a buildrule to run scaladoc to generate nice HTML documentation, but for now this will have to suffice...
 
 ### Posixpilot
 * com.geeksville.flight.lead.FlightLead - The current slightly crufty 'main' app of Posixpilot.
@@ -76,4 +77,4 @@ You'll want to make your MavlinkServer extend InstrumentedActor and use the glob
 
 Alternatively, if your API is entirely 'polled' you might be able skip listening to VehicleMonitor messages. You could instead just _use_ VehicleMonitor.  It has a bunch of datastructures that are meant to be read by any client code to see the current state of the vehicle, i.e. waypoints, location, status etc... 
 
-To change vehicle state you send messages to the vehicle monitor (search for DoGotoGuided) to see an example.
+To change vehicle state you send messages to the vehicle monitor (search for DoGotoGuided to see an example).
