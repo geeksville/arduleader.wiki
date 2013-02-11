@@ -1,6 +1,6 @@
 **Welcome to the Andropilot (arduleader) wiki!**
 
-![Andropilot Graphics ScreenShot](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png?width=500)
+![Andropilot Graphics ScreenShot](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png?width=800)
 
 * [Andropilot Features](wiki/Andropilot Features)
 * [Android Device Compatibility List](wiki/Android Device Compatibility List)
