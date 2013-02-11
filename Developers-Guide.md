@@ -1,6 +1,23 @@
-This document is intended to be a collaborative set of instructions/design decisions for developers interested in extending or reusing the Andropilot code.  
+This document is intended to be a collaborative set of instructions/design decisions for developers interested in extending or reusing the Andropilot code.  I'll get things started by creating some initial notes - if you have questions that are not addressed by this document either:
+* Poke around a bit, find the answer and update the document
+* Add you question inline and then send Kevin a note
 
 # Useful fundamentals
+
+## Scala
+This software is written in Scala.  If you have never written Scala code - don't be scared!  When getting started you can think of it as Java with a much cleaner syntax.  After you've looked at the code a bit and made some simple changes you can begin to use more functional programming features.  If you've never written Scala code beofre, I recommend reading [this short tutorial](http://www.scala-lang.org/docu/files/ScalaTutorial.pdf).
+
+## Android
+The [android developer site](developer.android.com) is very good.  If you've never developed Android code before, I recommend going through one of their small 'Hello World' examples first.  To make sure your IDE is working etc... before trying to build/extend this project.
+
+## Actors
+Because a runing GCS has numberous 'moving parts' (UDP senders, HTTP servers, USB interfaces, simulation threads etc...) the application makes extensive use of 'actors'.  Actors are a general computer science concept of self contained widgets that receive messages and perform actions based on those messages.  Typically in a JVM this is implemented behind the scenes as execution contexts that reuse a small pool of threads - with each context having a message queue of requests.
+
+The actor system we are using is modeled after [Akka](http://akka.io).  However due to some Android limitations we could not depend on the large & complex Akka environment.  Our 'baby' actor environment is provided through a few key classes in com.geeksville.akka:
+* InstrumentedActor - You should extend this trait with any object you want to make into an actor.  You will also need to provide a 'onReceive' method to handle any messages your actor understands (grep the code to see numerous examples)
+* MockAkka - The singleton top level actor controller.  Usually to create an actor you will call MockAkka.actorOf(new MyActor(args), "debuggablenameformyactor")
+* Scheduler - Used to send periodic or single time based messages to actors (it is bad to sleep in an actor, so if you want to do something periodically this is the way to go)
+* EventStream - Provides a publish/subscribe model for distributing different types of data.  Useful for GPS locations, received Mavlink messages etc...
 
 # Design overview
 
