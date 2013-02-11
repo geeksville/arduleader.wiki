@@ -41,6 +41,9 @@ Andropilot is actually part of a larger framework for a JVM based ground control
 # Development workflow
 This section gives additional guidance on how to build and debug this software (see README.md in the project for setup instructions).
 
+## Use eclipse for development
+If you are new to scala having an IDE that does completion is _really_ helpful.  So I'd recommend waiting on emacs etc... until you are reasonably comfortable.
+
 ## Test first on desktop
 The compile-link-debug cycle for Android is a little slow.  So I try to do as much debugging and development in Posixpilot as possible.  The usual workflow is to add a new feature in the common tree, then build and test it in posixpilot.  This works well because the Eclipse IDE (with the Scala-IDE plugin) gives a very nice debugger environment.
 
@@ -65,3 +68,8 @@ There are a lot to choose from, but to run well on Android or embedded devices y
 If you do decide to implement something from scratch, you can just associate some sort of RESTHandler class with a table of base URLs (with methods like handleGET, handlePOST, etc...).  Then make a subclass called FilesystemHandler to read files from a directory tree and return the appropriate response for handleGET.  
 
 You'd also make a MavlinkServer subclass of RESTHandler to serve up all your mavlink based data.
+
+### Use VehicleMonitor
+You'll want to make your MavlinkServer extend InstrumentedActor and use the global VehicleMonitor instance to do the 'heavy lifting' of your app.  (If I have time in the next few days I could add a little stub demonstrating this to common?).  The code of this little stub will look an awful lot like AndroServiceClient.MyVehicleListener.  In your onReceive method you can listen for messages like MsgModeChanged etc...
+
+Alternatively, if your API is entirely 'polled' you might be able skip listening to VehicleMonitor messages. You could instead just _use_ VehicleMonitor.  It has a bunch of datastructures that are meant to be read by any client code to see the current state of the vehicle, i.e. waypoints, location, status etc... 
