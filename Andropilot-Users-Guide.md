@@ -31,6 +31,11 @@ Once you download the application it is quite straight forward, it installs auto
 **Andropilot Application Overview**
 
 ![Screen Capture showing Overview of Andropilot Graphic User Interface](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
+Latest Release UI Update which includes Quadcopter Icons from Scott Berfield!
+![Screen Capture Latest UI Updates]
+(http://api.ning.com/files/okGNM-sEylwQXThMw4drr6y*69r5lhx829NZBZMN*R3UESpOJarMOhMdBPmyFHJc7gbpSvo2pbD*eWrLnKgC6RYk6K2dasl*/initscreenandropilot.png?width=721)
+
+***
 
 **The initial Ground Station screen is composed of 3 sections:**
 
@@ -47,6 +52,9 @@ The basic user interface sections allow you to see in realtime all areas of inte
 ***
 
 The main control functionality of the Andropilot application occurs through the interaction with the **Settings section** (Top right corner of the application with 3 bullets) and the **flight modes interface** on the (Top Right middle corner of the Application)
+![Settings Section ScreenCapture]
+(http://api.ning.com/files/okGNM-sEylz3mMocEC-0jaTf-3Li2Xg04KhIxYlamS-8XFfr1qre3-v0PI761odbjOkykBO*vcKUQY9XDbaNVd*-wLQ386Ji/initscreennew_flightmode.png?width=721)
+
    * **Flight Modes Section** - By pressing the flight modes button(Top Middle right with gray down arrow) you are able to change in realtime the flight mode of the APM flight control/autopilot. You can change between any available flight modes you have programmed into your APM such as:
      * _Stabilize Mode_
      * _Autopilot Mode_
@@ -55,37 +63,53 @@ The main control functionality of the Andropilot application occurs through the 
      * _Both FlyByWire Modes_
      * _RTL - Return to Launch_
      * _Etc...All modes for APM are available in this drop down menu._
-   * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu.
-     * **Full Settings Menu** - In the full settings menu you get a full screen on the application where you can interact with the following settings:
-       * **Fight Preferences**
-          * **_Voltage Warning Level_** - Allows changing the voltage warning levels in Volts.
-          * **_Percent Charge Warning Level_** - Allows changing the percent of Charge warning level in percent.
-          * **_RSSI Warning Level_** - Allows changing the RSSI signal minimum warning level in signal percent.
-          * **_Satellite Warning Level_** - Allows changing the satellite warning level in number of satellites minimum.
-          * **_Speech Enablement_** - Clicking on this enables or disables speech messages.
-          * **_Announce Altitude Threshold_** - Allows changing the altitude change threshold in meters.
-       * **Mavlink Preferences**
-          * **_Log To File_** - This enables or disables logging to the android devices SDCARD under /sdcard/andropilot.
-          * **_Keep Screen On_** - This enables or disables keeping the screen on when running the application
-          * **_Stay Awake When Connected_** - This enables or disables CPU Awake on the Android Device to keep it from sleeping.
-       * **Networking Preferences**
-          * **_UDP Mode Selection_** - Allows selecting type of UDP Mode. Disabled, Uplink or Downlink.
-          * **_Inbound Port Number_** - Allows changing the UDP port number for the inbound UDP port.
-          * **_Outbound Host_** - Allows changing the outbound host ip address of the receiving host.
-          * **_Outbound Port Number_** - Allows changing the outbound UDP Port number for the receiving host.
-       * **Serial Preferences**
-          * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected to the androids usb port.
-          * **_APM Baud Rate_** - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
+
+![Screen Capture Settings Menu1]
+(http://api.ning.com/files/okGNM-sEylzYhOodbAD-gBs05RyRNiwU15ASmhIrQkNgmh6yQ8bCzeihrock4NzBF6p1WGJi5vSfxJsmlcw9vh-pLO3uvQbU/initscreennew_settings_followme.png?width=721)
+   * **Settings Section** - When you click on the settings section you can either enable speech which allows for audio prompting of realtime changes with the APM or you can click on Settings to go into the full settings menu. 
+     * **Full Settings Menu** - In the full settings menu you get a full screen on the application where you can interact with the following settings. ![Screen Capture Full Settings 1](http://api.ning.com/files/okGNM-sEylxI8HynHVVNDn8B7ETvfD*isSexBlLYQRM8rBhIaKbJVcX8GVha3lZmeyREd9CsMBbeKXf4qPO25uglMKM-lP3W/initscreennew_settings_fullscreen_1.png?width=721)       
+          * **Flight Preferences**
+           * **_Voltage Warning Level_** - Allows changing the voltage warning levels in Volts.
+           * **_Percent Charge Warning Level_** - Allows changing the percent of Charge warning level in percent.
+           * **_RSSI Warning Level_** - Allows changing the RSSI signal minimum warning level in signal percent.
+           * **_Satellite Warning Level_** - Allows changing the satellite warning level in number of satellites minimum.
+           * **_Speech Enablement_** - Clicking on this enables or disables speech messages.
+           * **_Announce Altitude Threshold_** - Allows changing the altitude change threshold in meters.
+![Screen Capture Settings 2](http://api.ning.com/files/okGNM-sEylxiGe8RR1mTv9RcREUj2LCcgU0Ux0lOm5p588XJIufxnDKTbxv63rY9WmQI*NMdjBPIcwg2nzKYYFYOpuAZcXCs/initscreennew_settings_fullscreen_2.png?width=721)           
+          * **Mavlink Preferences** 
+           * **_Log To File_** - This enables or disables logging to the android devices SDCARD under /sdcard/andropilot.
+           * **_Keep Screen On_** - This enables or disables keeping the screen on when running the application
+           * **_Stay Awake When Connected_** - This enables or disables CPU Awake on the Android Device to keep it from sleeping.
+![Screen Capture Settings 3](http://api.ning.com/files/okGNM-sEylw1C2wA*IDAn5LU9zIfn-jBAbwgofCpyM909ixASaaJkryvvIittMB3eps-Cq9mFWcQn4uSHwHq8UGy9luiZSxn/initscreennew_settings_fullscreen_3.png?width=721)
+          * **Networking Preferences**
+           * **_UDP Mode Selection_** - Allows selecting type of UDP Mode. Disabled, Uplink or Downlink.
+           * **_Inbound Port Number_** - Allows changing the UDP port number for the inbound UDP port.
+           * **_Outbound Host_** - Allows changing the outbound host ip address of the receiving host.
+           * **_Outbound Port Number_** - Allows changing the outbound UDP Port number for the receiving host.
+          * **Serial Preferences**
+           * **_Wireless Baud Rate_** - Allows changing the baud rate for the serial modem (3DRobotics or Xbee) connected to the androids usb port.
+           * **_APM Baud Rate_** - Allows changing the baud rate for the direct USB to USB connection between the Android Tablet and the APM USB port on the APM. 
 
 ***
 
 _You can enter additional sections of the application by sliding over the **Blue Highlighted section with your finger right above the Vehicle Overview Section** - looks like a blue bar. When you slide to the left you can enter additional sections described below:_
-   * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section
+![Screen Capture Overview](http://api.ning.com/files/9v7KP*xxVduItGBqfCqdK*IuAyDRO0CY3tk9cB2EctUShTL7guT2Q6vSVOmOzZyLw8ocDyDmWeSCbIrMhEFzxHtAspcV85Fp/screenshotoverview.png)
+   * **Overview Section** - This is the first screen on the right side of the application and includes the Vehicle Overview Section and the Status Messages Section.
+
+![Screen Capture Parameters](http://api.ning.com/files/okGNM-sEylzJ1AjB2UuaBU57Oii-TKtvuAoOUAb6ueYI*Wq8FmShV1XZ7M8x3z7Ck*Rpyi0s5z0HA5bp*BgKlXva*ikECjPh/initscreennew_parameters.png?width=721)
+
    * **Parameters Section** - You can enter this section by sliding left with you finger, it allows you to see in realtime all major parameters associated with the APM flight control/autopilot as well as change and write updates to these parameters in realtime.
+
+![Screen Capture Waypoints Section](http://api.ning.com/files/okGNM-sEylz8wdIEZaS48-a*ctiHmjMPchlsmgZ7ho9n3s8RstgS7WIPM0EcdL5a0bl989ewK3OkO955lYDAXElgvnQ-5WAv/initscreennew_waypoints.png?width=721)
+
    * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
+
+![Screen Capture HUD Section](http://api.ning.com/files/okGNM-sEylzz0-oNkzTMdSXC0ypdSLFCohGcDnR1MjzBt*-MRG6-K9fL2sO8uoqYpiHNpEze1*ED2ERnQQa8TJzPLVnaKUoB/initscreennew_hud.png?width=721)
+
    * **HUD Section** - If you continue sliding left you will enter the HUD Section next, this section allows you to see a realtime (HUD) heads up display associated to your APM flight control/autopilot. You will be able to see roll, pitch and yaw angles as well as climb and descent angles of the aircraft. You will also see current compass direction & course.
 
-   ![(Screen Capture of HUD Section)](http://api.ning.com/files/Y7XrEGzfaFe4BrE9b6W2O3z75S5nh8PI*c88GJjy8nyi2EPVmAhri0*f9bfVjEh6WUa7tuDQhSJ*a95M2yIznHTvbj4BW-Bv/770_2013020812393400_enshot_20130207213930.png?width=721)
+![Screen Capture RC Channels Section](http://api.ning.com/files/okGNM-sEylx2Ued-2dvBkdArdbfaJRzLpRb7xwyUTgN8ER0*dAlVxnTRIUGBk2i9XPgKgihihqmcYmUi9STjS3DuPBhvL-LZ/initscreennew_rcchannels.png?width=721)
+
    * **RC Channels Section** - If you continue sliding left you will enter the RC Channels Section next, this section allows you to see the current RC channel information coming from the APM through the telemetry to the ground station.
 
 ***
@@ -94,4 +118,4 @@ This Andropilot Users Guide is a work in progress, it will be updated regularly 
 
 _Expect a video overview as well in the next coming days, check the guide & the [diydrones thread](http://www.diydrones.com/forum/topics/andropilot-alpha-tester-discussion-for-this-android-application?id=705844%3ATopic%3A1094076&page=43) for the link as we release it._
 
-_**Updated on: February 8th, 2013 @ 1:57pm PST**_
+_**Updated on: February 11th, 2013 @ 2:21pm PST**_
