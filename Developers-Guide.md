@@ -39,7 +39,7 @@ There is a fair amount of internal documentation.  Eventually someone will add a
 * com.geeksville.mavlink.MavlinkFtdi - The code that talks to FTDI based devices on libusb based machines
 
 ### The common library
-* com.geeksville.flight.VehicleMonitor - This class attempts to maintain a complete model of some Mavlink vehicle.  In andropilot & posixpilot we create one instance of this class and use it for most of the interesting behavior in the app.
+* com.geeksville.flight.VehicleModel - This class attempts to maintain a complete model of some Mavlink vehicle.  In andropilot & posixpilot we create one instance of this class and use it for most of the interesting behavior in the app.
 
 # Development workflow
 This section gives additional guidance on how to build and debug this software (see README.md in the project for setup instructions).
@@ -72,9 +72,9 @@ If you do decide to implement something from scratch, you can just associate som
 
 You'd also make a MavlinkServer subclass of RESTHandler to serve up all your mavlink based data.
 
-### Use VehicleMonitor
-You'll want to make your MavlinkServer extend InstrumentedActor and use the global VehicleMonitor instance to do the 'heavy lifting' of your app.  (If I have time in the next few days I could add a little stub demonstrating this to common?).  The code of this little stub will look an awful lot like AndroServiceClient.MyVehicleListener.  In your onReceive method you can listen for messages like MsgModeChanged etc...
+### Use VehicleModel
+You'll want to make your MavlinkServer extend InstrumentedActor and use the global VehicleModel instance to do the 'heavy lifting' of your app.  (If I have time in the next few days I could add a little stub demonstrating this to common?).  The code of this little stub will look an awful lot like AndroServiceClient.MyVehicleListener.  In your onReceive method you can listen for messages like MsgModeChanged etc...
 
-Alternatively, if your API is entirely 'polled' you might be able skip listening to VehicleMonitor messages. You could instead just _use_ VehicleMonitor.  It has a bunch of datastructures that are meant to be read by any client code to see the current state of the vehicle, i.e. waypoints, location, status etc... 
+Alternatively, if your API is entirely 'polled' you might be able skip listening to VehicleModel messages. You could instead just _use_ VehicleModel.  It has a bunch of data structures that are meant to be read by any client code to see the current state of the vehicle, i.e. waypoints, location, status etc... 
 
 To change vehicle state you send messages to the vehicle monitor (search for DoGotoGuided to see an example).
