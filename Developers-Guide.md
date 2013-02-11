@@ -8,7 +8,7 @@ This document is intended to be a collaborative set of instructions/design decis
 This software is written in Scala.  If you have never written Scala code - don't be scared!  When getting started you can think of it as Java with a much cleaner syntax.  After you've looked at the code a bit and made some simple changes you can begin to use more functional programming features.  If you've never written Scala code beofre, I recommend reading [this short tutorial](http://www.scala-lang.org/docu/files/ScalaTutorial.pdf).
 
 ## Android
-The [android developer site](developer.android.com) is very good.  If you've never developed Android code before, I recommend going through one of their small 'Hello World' examples first.  To make sure your IDE is working etc... before trying to build/extend this project.
+The [android developer site](http://developer.android.com) is very good.  If you've never developed Android code before, I recommend going through one of their small 'Hello World' examples first.  To make sure your IDE is working etc... before trying to build/extend this project.
 
 ## Actors
 Because a runing GCS has numberous 'moving parts' (UDP senders, HTTP servers, USB interfaces, simulation threads etc...) the application makes extensive use of 'actors'.  Actors are a general computer science concept of self contained widgets that receive messages and perform actions based on those messages.  Typically in a JVM this is implemented behind the scenes as execution contexts that reuse a small pool of threads - with each context having a message queue of requests.
