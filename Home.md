@@ -4,5 +4,6 @@
 * [Android Device Compatibility List](wiki/Android Device Compatibility List)
 * [Autopilot Platform Compatibility List](wiki/Autopilot Platform Compatibility List)
 * [Andropilot Users Guide](wiki/Andropilot Users Guide)
+* [Andropilot Developers Guide](wiki/Andropilot Developers)
 * [Troubleshooting](wiki/Troubleshooting)
  
