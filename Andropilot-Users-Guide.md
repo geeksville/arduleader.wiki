@@ -16,6 +16,7 @@ The goal of the project is to create an Open Source Android based Ground Station
 
 * Android Tablet or Phone running Android version 3.2 or Higher. Some performance benefits are achieved on versions of Android 4.2 or higher due to changes in features and functions. Please be aware Mavlink protocol speed will not be as fast on Android versions below version 4.2.
 * 3DRobotics Wireless Telemetry Modem pair - one for the ground station and one for the APM flight control/autopilot.
+* Internet Access via Wifi Router, Wifi HotSpot, Cell Phone Tether - required for Google Maps to function properly within Andropilot.
 
 ***
 
