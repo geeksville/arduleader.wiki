@@ -7,6 +7,8 @@ This document is intended to be a collaborative set of instructions/design decis
 ## Scala
 This software is written in Scala.  If you have never written Scala code - don't be scared!  When getting started you can think of it as Java with a much cleaner syntax.  After you've looked at the code a bit and made some simple changes you can begin to use more functional programming features.  If you've never written Scala code beofre, I recommend reading [this short tutorial](http://www.scala-lang.org/docu/files/ScalaTutorial.pdf).
 
+Because Scala 'mixes and matches' with Java.  If you have some bit of Java code that you want to reuse, there is no need to port it.  Just add it to the source tree and use it just like any other Scala/Java class.
+
 ## Android
 The [android developer site](http://developer.android.com) is very good.  If you've never developed Android code before, I recommend going through one of their small 'Hello World' examples first.  To make sure your IDE is working etc... before trying to build/extend this project.
 
