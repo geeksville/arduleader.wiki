@@ -11,6 +11,9 @@ The goal of the project is to create an Open Source Android based Ground Station
 
 **This software is BETA so please be aware of that**, in it's current stage do not use it as your primary ground station when flying APM - have your radio at the ready this is BETA code!
 
+**Video Overview/Introduction - Andropilot Overview**
+![Video Overview - Andropilot](https://vimeo.com/59501560)
+
 
 **Equipment Requirements to Utilize Andropilot:**
 
