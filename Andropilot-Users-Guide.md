@@ -11,9 +11,6 @@ The goal of the project is to create an Open Source Android based Ground Station
 
 **This software is BETA so please be aware of that**, in it's current stage do not use it as your primary ground station when flying APM - have your radio at the ready this is BETA code!
 
-**[Video Overview/Introduction - Andropilot Overview](https://vimeo.com/59501560)**
-
-
 **Equipment Requirements to Utilize Andropilot:**
 
 * Android Tablet or Phone running Android version 3.2 or Higher. Some performance benefits are achieved on versions of Android 4.2 or higher due to changes in features and functions. Please be aware Mavlink protocol speed will not be as fast on Android versions below version 4.2.
@@ -25,6 +22,8 @@ The goal of the project is to create an Open Source Android based Ground Station
 **Getting Started with Andropilot**
 
 Before you can utilize Andropilot you need to download and install it. Andropilot can be downloaded two ways, via the [Google Playstore](https://play.google.com/store/search?q=andropilot) or via the [download section for the Andropilot project on Github.](https://github.com/geeksville/arduleader/downloads). The latest code for Andropilot is available quickest on the github download section, the Google Playstore may have a delay in having the latest copy of the code, just be aware and check the version number listed when downloading from Playstore.
+
+**[Video Overview/Introduction - Andropilot Overview](https://vimeo.com/59501560)**
 
 **Installation**
 
