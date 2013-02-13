@@ -3,7 +3,7 @@ In general any 'high end' device with Android 3.1 or later should work fine with
 If anyone already has a device with >=3.1 and <4.2, don't worry.  The app will continue to work, but it is possible to get much better USB throughput with 4.2 or later.
 
 # Known working devices
-**(Understand that Cell Phones use firmware from provider, customized by provider so the below list does not guarantee your device will work)**
+**(Understand that Cell Phones use firmware from provider, customized by provider so the below list does not guarantee your device will work- the list below is provided by people who have successfully used it, we do not know what cell provider they used or which specific firmware or version they are operating on)**
 * Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tablets, but the price is good and the software support from Google is top notch.
 * Google Nexus 10"
 * Samsung Galaxy Nexus
