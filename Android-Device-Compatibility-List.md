@@ -21,6 +21,7 @@ If anyone already has a device with >=3.1 and <4.2, don't worry.  The app will c
 * GT-I93000
 * ASUS Transformer Infinity TF700
 * Work great on the Toshiba Thrive tablet - Thrive has built in USB A port no adapter needed. Tested on Xbee 900mhz. Nice work.
+* HTC One X+
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
