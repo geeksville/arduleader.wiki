@@ -17,6 +17,7 @@ Most anything that uses mavlink should work (in theory).  Please add tested soft
 # Known working devices
 **(Understand that Cell Phones use firmware from provider, customized by provider so the below list does not guarantee your device will work- the list below is provided by people who have successfully used it, we do not know what cell provider they used or which specific firmware or version they are operating on)**
 * Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tablets, but the price is good and the software support from Google is top notch.
+* Archos GamePad (Andropilot supports the built in joysticks)
 * Google Nexus 10"
 * Samsung Galaxy Nexus
 * HTC Droid DNA
