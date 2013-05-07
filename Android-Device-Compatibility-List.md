@@ -6,6 +6,8 @@ If anyone already has a device with >=3.1 and <4.2, don't worry.  The app will c
 Most anything that uses mavlink should work (in theory).  Please add tested software below:
 * ArduPilot
 * ArduCopter
+* MegaPirateNG
+* PX4
 
 # Known working radios
 * 3DR radios direct USB connect to tablet
