@@ -39,6 +39,7 @@ Most anything that uses mavlink should work (in theory).  Please add tested soft
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
+* YARVIK XENTA 10ic - You'll need to manually install the latest google maps before Andropilot will work.
 * PIPOv2 - Needs a kernel update installed?
 
 # Known problem devices
