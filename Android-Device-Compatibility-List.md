@@ -46,3 +46,4 @@ Most anything that uses mavlink should work (in theory).  Please add tested soft
 
 # Known problem devices
 * Nexus 4 - USB is apparently missing 5V, so they turned the feature off in software. A xda-forums build might work, but you'd need a powered hub.  See [bug](https://android.googlesource.com/device/lge/mako/+show/f608db225c5ead1c255fd84fa7f5431c2e3b3a72%5E2).
+* AllWinner - This super cheap tablet apparently has a bug in their USB implementation.
