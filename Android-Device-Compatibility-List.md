@@ -27,7 +27,7 @@ Most anything that uses mavlink should work (in theory).  Please add tested soft
 * Motorola Xoom/3G
 * Motorola Droid RAZR Maxx HD
 * ACER Iconia WTAB500
-* ACER Iconia TAB500
+* ACER Iconia A500/A501
 * Samsung Galaxy SII
 * Samsung Galaxy S3
 * Samsung Galaxy Note II
