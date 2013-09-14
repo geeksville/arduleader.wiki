@@ -29,7 +29,7 @@ Most anything that uses mavlink should work (in theory).  Please add tested soft
 * ACER Iconia WTAB500
 * ACER Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
 * Samsung Galaxy S
-* Samsung Galaxt S2
+* Samsung Galaxy S2
 * Samsung Galaxy S3
 * Samsung Galaxy S4
 * Samsung Galaxy Note II
