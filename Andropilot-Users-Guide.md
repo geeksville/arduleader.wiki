@@ -102,6 +102,14 @@ _You can enter additional sections of the application by sliding over the **Blue
 
    * **Waypoints Section** - If you continue sliding to the left you will enter the waypoints section next, this section allows you to see the waypoints you have currently written to the APM.
 
+* Three ways to enter waypoints in Andropilot:
+** If the vehicle already contains any waypoints, they will automatically be displayed in Andropilot and are editable
+** If you ever open a mission planner .wpt file on your tablet web browser (either from the web or local SD card storage) the browser will ask you if you want to use Andropilot to open that file.  If you say yes, the new waypoints will be uploaded
+** Just 'long-click' on the map and a provisional waypoint will appear, the menu will let you choose 'go-to' (does guided mode to that point) or 'add' to the flightplan.  
+* To edit waypoints (you must be connected to the vehicle):
+** On either the waypoint list (see the sliding panels on the right) or the map view, just click on a waypoint.  You can then drag it around, change its type, altitude, parameters etc...
+Once you've made any change a button will pop up prominently to upload waypoints to vehicle.  You can keep making changes, but the new flightplan won't be sent until you hit that button.
+
 ![Screen Capture HUD Section](http://api.ning.com/files/okGNM-sEylzz0-oNkzTMdSXC0ypdSLFCohGcDnR1MjzBt*-MRG6-K9fL2sO8uoqYpiHNpEze1*ED2ERnQQa8TJzPLVnaKUoB/initscreennew_hud.png?width=721)
 
    * **HUD Section** - If you continue sliding left you will enter the HUD Section next, this section allows you to see a realtime (HUD) heads up display associated to your APM flight control/autopilot. You will be able to see roll, pitch and yaw angles as well as climb and descent angles of the aircraft. You will also see current compass direction & course.
