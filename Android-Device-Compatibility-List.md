@@ -41,6 +41,7 @@ Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tabl
 * Work great on the Toshiba Thrive tablet - Thrive has built in USB A port no adapter needed. Tested on Xbee 900mhz. Nice work.
 * HTC One X+
 * Sony Xperia Pro MK16i flashed with Android 4.0.4
+* Asus Transformer TF101 (you have to have the optional keyboard which has USB port)
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
