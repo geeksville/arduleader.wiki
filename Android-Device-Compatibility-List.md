@@ -37,11 +37,11 @@ Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tabl
 * Samsung Galaxy Tab II
 * Vizio VTAB1008
 * GT-I93000
-* ASUS Transformer Infinity TF700
+* ASUS Transformer Infinity TF700 (see link for source for a USB adapter https://secure.bhphotovideo.com/c/search?Ntt=ASUSBKTF101&N=0&InitialSearch=yes&sts=ma&Top+Nav-Search=)
 * Work great on the Toshiba Thrive tablet - Thrive has built in USB A port no adapter needed. Tested on Xbee 900mhz. Nice work.
 * HTC One X+
 * Sony Xperia Pro MK16i flashed with Android 4.0.4
-* Asus Transformer TF101 (you have to have the optional keyboard which has USB port)
+* Asus Transformer TF101 (you have to have the optional keyboard which has USB port) (see above for Asus Transformer Infinity...same adapter should work on the TF101 making the need for the keyboard unnecessary)
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
