@@ -43,6 +43,7 @@ Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tabl
 * Sony Xperia Pro MK16i flashed with Android 4.0.4
 * Asus Transformer TF101 (you have to have the optional keyboard which has USB port) (see above for Asus Transformer Infinity...same adapter should work on the TF101 making the need for the keyboard unnecessary)
 * Robert Lefebvre: Hey Kevin, so Andropilot seems to work on Sony Xperia Z1.  Waterproof!
+* Asus Transformer TF300 with dock(has usb) or the Asus adapter above.
 
 # Devices that work, with tweaking 
 (please include notes about special steps needed)
