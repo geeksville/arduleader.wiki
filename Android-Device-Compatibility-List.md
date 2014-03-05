@@ -37,6 +37,7 @@ Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tabl
 * Samsung Galaxy Tab II
 * Vizio VTAB1008
 * GT-I93000
+* ASUS ME180A-1A020A
 * ASUS Transformer Infinity TF700 (see link for source for a USB adapter https://secure.bhphotovideo.com/c/search?Ntt=ASUSBKTF101&N=0&InitialSearch=yes&sts=ma&Top+Nav-Search=)
 * Work great on the Toshiba Thrive tablet - Thrive has built in USB A port no adapter needed. Tested on Xbee 900mhz. Nice work.
 * HTC One X+
