@@ -1,3 +1,3 @@
-The device
+The divice
 SAMSUNG Galaxy Note 10.1 (2014) 
 works well with Andropilot
