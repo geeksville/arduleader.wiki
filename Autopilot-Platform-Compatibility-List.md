@@ -8,3 +8,4 @@ Currently Andropilot works on the following Autopilot Platforms:
 * Crius AIOP
 * VRBRAIN
 * PX4 with ArduPilot
+* Paparazzi
