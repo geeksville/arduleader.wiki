@@ -15,3 +15,5 @@ Replace all akka repo references in all project folders with a working build:
 
 ### Missing object dapi is not a member of package com.geeksville (18 errors)(Cygwin)
 Ensure droneapi-protobuf is in the scope of the project. This problem also resolves itself in Linux Build Environments. 
+### error (google-play-services/android:aapt-generate) error generating resources
+Arduleader cant find the correct resource to build. Ensure ALL Android references (inside .sbt files) point to the correct platform type. New builds will require all references to use 'android-21' instead of 'android-19'. 
