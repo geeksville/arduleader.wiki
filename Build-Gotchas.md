@@ -1,7 +1,8 @@
 ### SBT "No java installations was detected."
 try "sbt -java-home YOUR/JAVA/HOME"
 
-### [ERROR] Could not resolve AKKA actor/s4fl repo
+###error (gcommon/*:update) sbt.ResolveException: unresolved dependency: com.typesafe.akka#akka-actor_2.10;2.4-SNAPSHOT: not found
+
 Replace all akka repo references in all project folders with a working build:
 
 `libraryDependencies ++= Seq(
