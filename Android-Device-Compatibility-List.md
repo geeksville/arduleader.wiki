@@ -35,6 +35,7 @@ Google Nexus 7".  The 'gold standard'.  There are nicer tablets and cheaper tabl
 * Samsung Galaxy S4 - micro USB, needs adapter
 * Samsung Galaxy Note II
 * Samsung Galaxy Tab II
+* Samsung Galaxy Tab S 10.5
 * Vizio VTAB1008
 * GT-I93000
 * ASUS ME180A-1A020A
